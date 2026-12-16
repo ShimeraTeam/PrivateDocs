@@ -68,6 +68,12 @@ export default defineConfig({
               ]
             },
             {
+              text: 'Roadmap',
+              items: [
+                { text: 'Post-EIP Roadmap', link: '/roadmap/post_eip_roadmap' }
+              ]
+            },
+            {
               text: 'Annexes',
               items: [
                 { text: 'Action Plan', link: '/annexes/plan-action' },
@@ -138,6 +144,12 @@ export default defineConfig({
                 { text: 'Security Map', link: '/fr/quality/security_map'},
                 { text: 'Branches', link: '/fr/quality/branches' },
                 { text: 'Commits', link: '/fr/quality/commits' }
+              ]
+            },
+            {
+              text: 'Feuille de route',
+              items: [
+                { text: 'Feuille de route après l\'EIP', link: '/fr/roadmap/post_eip_roadmap' }
               ]
             },
             {
