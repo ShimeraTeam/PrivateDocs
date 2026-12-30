@@ -1,4 +1,4 @@
-# Reproducibility Test
+# Reproducibility Test – 9 September 2026
 
 ## Objective
 
@@ -8,10 +8,13 @@ Verify that a person outside the project can install the Shimera library and set
 
 | Item | Details |
 | --- | --- |
+| **Date** | 9 September 2026 |
 | **Tester** | A 3rd-year Epitech student, not involved in the Shimera project |
+| **Shimera version** | Previous version of the library, before the complete rewrite started on 15 September 2026 |
 | **Machine** | Clean machine (Shimera never installed before) |
+| **Starting point** | A raylib template: raylib was already installed and set up. Shimera, however, had never been installed on the machine |
 | **Resources allowed** | Shimera documentation only |
-| **Task** | Install the library, link it to a new project and display a scene with Shimera shaders applied |
+| **Task** | Install the library, link it to a project based on a raylib template and display a scene with Shimera shaders applied |
 
 The team did not intervene during the test. The tester's blocking points were noted, then discussed with her at the end of the session.
 
@@ -19,7 +22,7 @@ The team did not intervene during the test. The tester's blocking points were no
 
 ### Time Taken
 
-**About 20 minutes** to go from a clean machine to a working project with Shimera installed and shaders applied to the scene.
+**About 20 minutes** to go from the raylib template to a working project with Shimera installed and shaders applied to the scene. This time does not include installing and setting up raylib, which the template already provided.
 
 ### Blocking Points
 
@@ -65,7 +68,7 @@ This structure makes the expected usage self-explanatory, even before reading th
 
 | Item | Result |
 | --- | --- |
-| Time to install and set up | ~20 minutes |
+| Time to install and set up Shimera | ~20 minutes (raylib already set up through a template) |
 | Blocking points | 2 (library linking, scene organization) |
 | Documentation changes | Clearer, more complete installation and linking guide |
 | API changes | `scene->begin()` / `scene->end()` bounds to delimit the scene |

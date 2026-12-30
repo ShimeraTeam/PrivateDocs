@@ -136,7 +136,6 @@ The typical flow: a signal spotted on **Reddit** or hit as a bug becomes a preci
 
 - Technology decisions: [Technology Comparative Briefs](/library/technology_comparative_briefs)
 - Distribution and community launch: [Diffusion Strategy](/deployment/diffusion_strategy)
-- Technical environment: [Technical Environment](/deployment/technology_environment)
 - OpenGL registry: <https://registry.khronos.org/OpenGL/>
 - learnopengl.com: <https://learnopengl.com/>
 - raylib: <https://www.raylib.com/>
