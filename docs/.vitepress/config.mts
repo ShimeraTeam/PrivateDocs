@@ -47,7 +47,13 @@ export default defineConfig({
             {
               text: 'Report',
               items: [
-                { text: 'Reproducibility Test', link: '/report/reproducibility_test' },
+                {
+                  text: 'Reproducibility Tests',
+                  items: [
+                    { text: '9 September 2026', link: '/report/reproducibility_test' },
+                    { text: '25 November 2026', link: '/report/reproducibility_test_2' }
+                  ]
+                },
                 {
                   text: 'POC',
                   items: [
@@ -120,7 +126,13 @@ export default defineConfig({
             {
               text: 'Rapport',
               items: [
-                { text: 'Test de reproductibilité', link: '/fr/report/reproducibility_test' },
+                {
+                  text: 'Tests de reproductibilité',
+                  items: [
+                    { text: '9 septembre 2026', link: '/fr/report/reproducibility_test' },
+                    { text: '25 novembre 2026', link: '/fr/report/reproducibility_test_2' }
+                  ]
+                },
                 {
                   text: 'POC',
                   items: [
