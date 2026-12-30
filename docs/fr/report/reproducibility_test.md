@@ -1,4 +1,4 @@
-# Test de reproductibilité
+# Test de reproductibilité – 9 septembre 2026
 
 ## Objectif
 
@@ -8,10 +8,13 @@ Vérifier qu'une personne extérieure au projet est capable d'installer la libra
 
 | Élément | Détails |
 | --- | --- |
+| **Date** | 9 septembre 2026 |
 | **Testeuse** | Une étudiante en 3ème année à Epitech, extérieure au projet Shimera |
+| **Version de Shimera** | Ancienne version de la librairie, avant la réécriture complète commencée le 15 septembre 2026 |
 | **Machine** | Machine vierge (Shimera jamais installé auparavant) |
+| **Point de départ** | Un template raylib : raylib était déjà installé et configuré. Shimera, en revanche, n'avait jamais été installé sur la machine |
 | **Ressources autorisées** | Documentation de Shimera uniquement |
-| **Tâche** | Installer la librairie, la lier à un nouveau projet et afficher une scène avec les shaders Shimera appliqués |
+| **Tâche** | Installer la librairie, la lier à un projet basé sur un template raylib et afficher une scène avec les shaders Shimera appliqués |
 
 L'équipe n'est pas intervenue pendant le test. Les points de blocage ont été relevés, puis discutés avec la testeuse à la fin de la session.
 
@@ -19,7 +22,7 @@ L'équipe n'est pas intervenue pendant le test. Les points de blocage ont été 
 
 ### Temps nécessaire
 
-**Environ 20 minutes** pour passer d'une machine vierge à un projet fonctionnel avec Shimera installé et les shaders appliqués à la scène.
+**Environ 20 minutes** pour passer du template raylib à un projet fonctionnel avec Shimera installé et les shaders appliqués à la scène. Ce temps ne comprend pas l'installation et la configuration de raylib, déjà fournies par le template.
 
 ### Points de blocage
 
@@ -65,7 +68,7 @@ Cette structure rend l'utilisation attendue explicite, avant même de lire la do
 
 | Élément | Résultat |
 | --- | --- |
-| Temps d'installation et de mise en place | ~20 minutes |
+| Temps d'installation et de mise en place de Shimera | ~20 minutes (raylib déjà configuré via un template) |
 | Points de blocage | 2 (liaison de la librairie, organisation de la scène) |
 | Modifications de la documentation | Guide d'installation et de liaison plus clair et plus complet |
 | Modifications de l'API | Bornes `scene->begin()` / `scene->end()` pour délimiter la scène |
