@@ -134,7 +134,6 @@ Le flux typique : un signal repéré sur **Reddit** ou rencontré sous forme de 
 
 - Choix technologiques : [Comparatifs technologiques](/fr/library/technology_comparative_briefs)
 - Diffusion et lancement communautaire : [Stratégie de diffusion](/fr/deployment/diffusion_strategy)
-- Environnement technique : [Environnement Technique](/fr/deployment/technology_environment)
 - Registre OpenGL : <https://registry.khronos.org/OpenGL/>
 - learnopengl.com : <https://learnopengl.com/>
 - raylib : <https://www.raylib.com/>
