@@ -1,0 +1,919 @@
+﻿Initial measurement replayed on 2026-12-29: clang-tidy 23.1.8 -p=build on src/ and examples/ (34 files)
+Code: commit aa40c0d (2026-10-08). Rules: .clang-tidy from commit 617d9f4 (2026-10-12), the version used in October.
+Check: the same setup with clang-tidy 22.1.3 gives 50, the October figure.
+
+clang-tidy.exe : [1/34] Processing file 
+Shimera\examples\opengl\OpenGLMain.cpp.
+Au caractère Ligne:6 : 2
++  & $T[$v] -p=build $f *> $o
++  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([1/34] Processi...OpenGLMain.cpp.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+16347 warnings and 1 error generated.
+Error while processing 
+Shimera\examples\opengl\OpenGLMain.cpp.
+[2/34] Processing file 
+Shimera\examples\raylib\RaylibMain.cpp.
+17089 warnings and 1 error generated.
+Error while processing 
+Shimera\examples\raylib\RaylibMain.cpp.
+[3/34] Processing file 
+Shimera\examples\sdl\SdlMain.cpp.
+17965 warnings and 1 error generated.
+Error while processing 
+Shimera\examples\sdl\SdlMain.cpp.
+[4/34] Processing file 
+Shimera\examples\sfml\SfmlMain.cpp.
+18676 warnings and 1 error generated.
+Error while processing 
+Shimera\examples\sfml\SfmlMain.cpp.
+[5/34] Processing file 
+Shimera\src\common\File.cpp.
+19212 warnings and 1 error generated.
+Error while processing 
+Shimera\src\common\File.cpp.
+[6/34] Processing file Shimera\src\Context.cpp.
+30905 warnings and 1 error generated.
+Error while processing Shimera\src\Context.cpp.
+[7/34] Processing file 
+Shimera\src\EffectPipeline.cpp.
+42618 warnings and 1 error generated.
+Error while processing 
+Shimera\src\EffectPipeline.cpp.
+[8/34] Processing file 
+Shimera\src\effects\Bloom.cpp.
+43142 warnings and 1 error generated.
+Error while processing 
+Shimera\src\effects\Bloom.cpp.
+[9/34] Processing file 
+Shimera\src\effects\Brightness.cpp.
+43666 warnings and 1 error generated.
+Error while processing 
+Shimera\src\effects\Brightness.cpp.
+[10/34] Processing file 
+Shimera\src\effects\ChromaticAberration.cpp.
+44190 warnings and 1 error generated.
+Error while processing 
+Shimera\src\effects\ChromaticAberration.cpp.
+[11/34] Processing file 
+Shimera\src\effects\Contrast.cpp.
+44714 warnings and 1 error generated.
+Error while processing 
+Shimera\src\effects\Contrast.cpp.
+[12/34] Processing file 
+Shimera\src\effects\Distortion.cpp.
+45242 warnings and 1 error generated.
+Error while processing 
+Shimera\src\effects\Distortion.cpp.
+[13/34] Processing file 
+Shimera\src\effects\Effect.cpp.
+45762 warnings and 1 error generated.
+Error while processing 
+Shimera\src\effects\Effect.cpp.
+[14/34] Processing file 
+Shimera\src\effects\GaussianBlur.cpp.
+46286 warnings and 1 error generated.
+Error while processing 
+Shimera\src\effects\GaussianBlur.cpp.
+[15/34] Processing file 
+Shimera\src\effects\Pixelisation.cpp.
+46811 warnings and 1 error generated.
+Error while processing 
+Shimera\src\effects\Pixelisation.cpp.
+[16/34] Processing file 
+Shimera\src\effects\Saturation.cpp.
+47335 warnings and 1 error generated.
+Error while processing 
+Shimera\src\effects\Saturation.cpp.
+[17/34] Processing file 
+Shimera\src\effects\Vignette.cpp.
+47859 warnings and 1 error generated.
+Error while processing 
+Shimera\src\effects\Vignette.cpp.
+[18/34] Processing file 
+Shimera\src\GL\GLError.cpp.
+59592 warnings and 1 error generated.
+Error while processing 
+Shimera\src\GL\GLError.cpp.
+[19/34] Processing file 
+Shimera\src\GL\GLFramebuffer.cpp.
+71283 warnings and 1 error generated.
+Error while processing 
+Shimera\src\GL\GLFramebuffer.cpp.
+[20/34] Processing file 
+Shimera\src\GL\GLMesh.cpp.
+82970 warnings and 1 error generated.
+Error while processing 
+Shimera\src\GL\GLMesh.cpp.
+[21/34] Processing file 
+Shimera\src\GL\GLPostProcessor.cpp.
+94682 warnings and 1 error generated.
+Error while processing 
+Shimera\src\GL\GLPostProcessor.cpp.
+[22/34] Processing file 
+Shimera\src\GL\GLShader.cpp.
+106425 warnings and 1 error generated.
+Error while processing 
+Shimera\src\GL\GLShader.cpp.
+[23/34] Processing file 
+Shimera\src\GL\GLStateGuard.cpp.
+118100 warnings and 1 error generated.
+Error while processing 
+Shimera\src\GL\GLStateGuard.cpp.
+[24/34] Processing file 
+Shimera\src\GL\GLTexture.cpp.
+129777 warnings and 1 error generated.
+Error while processing 
+Shimera\src\GL\GLTexture.cpp.
+[25/34] Processing file 
+Shimera\src\hosts\GlfwTarget.cpp.
+141454 warnings and 1 error generated.
+Error while processing 
+Shimera\src\hosts\GlfwTarget.cpp.
+[26/34] Processing file 
+Shimera\src\hosts\RaylibTarget.cpp.
+142123 warnings and 1 error generated.
+Error while processing 
+Shimera\src\hosts\RaylibTarget.cpp.
+[27/34] Processing file 
+Shimera\src\hosts\SdlTarget.cpp.
+154097 warnings and 1 error generated.
+Error while processing 
+Shimera\src\hosts\SdlTarget.cpp.
+[28/34] Processing file 
+Shimera\src\hosts\SfmlTarget.cpp.
+154783 warnings and 1 error generated.
+Error while processing 
+Shimera\src\hosts\SfmlTarget.cpp.
+[29/34] Processing file 
+Shimera\src\materials\Fresnel.cpp.
+155306 warnings and 1 error generated.
+Error while processing 
+Shimera\src\materials\Fresnel.cpp.
+[30/34] Processing file 
+Shimera\src\materials\Material.cpp.
+167015 warnings and 1 error generated.
+Error while processing 
+Shimera\src\materials\Material.cpp.
+[31/34] Processing file 
+Shimera\src\scene\Camera.cpp.
+169296 warnings and 1 error generated.
+Error while processing 
+Shimera\src\scene\Camera.cpp.
+[32/34] Processing file 
+Shimera\src\scene\Transform.cpp.
+171576 warnings and 1 error generated.
+Error while processing 
+Shimera\src\scene\Transform.cpp.
+[33/34] Processing file 
+Shimera\src\uniform\Mat4.cpp.
+171578 warnings and 1 error generated.
+Error while processing 
+Shimera\src\uniform\Mat4.cpp.
+[34/34] Processing file 
+Shimera\src\uniform\UniformBlock.cpp.
+183283 warnings and 1 error generated.
+Error while processing 
+Shimera\src\uniform\UniformBlock.cpp.
+examples\opengl\OpenGLMain.cpp:43:17: warning: initialization of 'kClearColor' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   43 | const glm::vec3 kClearColor{18.0f / 255.0f, 20.0f / 255.0f, 28.0f / 255.0f};
+      |                 ^
+C:\Users\eddyg\AppData\Local\.xmake\packages\g\glm\1.0.1\18615f0387cd4e2ab2e9ea9965afc784\include\glm\./ext\../detail\type_vec3.inl:39:49: note: possibly throwing constructor declared here
+   39 |         GLM_FUNC_QUALIFIER GLM_CONSTEXPR vec<3, T, Q>::vec(T _x, T _y, T _z)
+      |                                                        ^
+examples\opengl\OpenGLMain.cpp:45:17: warning: initialization of 'kBoxSize' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   45 | const glm::vec3 kBoxSize{2.8f, 2.1f, 2.1f};
+      |                 ^
+C:\Users\eddyg\AppData\Local\.xmake\packages\g\glm\1.0.1\18615f0387cd4e2ab2e9ea9965afc784\include\glm\./ext\../detail\type_vec3.inl:39:49: note: possibly throwing constructor declared here
+   39 |         GLM_FUNC_QUALIFIER GLM_CONSTEXPR vec<3, T, Q>::vec(T _x, T _y, T _z)
+      |                                                        ^
+examples\opengl\OpenGLMain.cpp:46:17: warning: initialization of 'kBoxPosition' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   46 | const glm::vec3 kBoxPosition{-1.95f, 1.05f, 0.0f};
+      |                 ^
+C:\Users\eddyg\AppData\Local\.xmake\packages\g\glm\1.0.1\18615f0387cd4e2ab2e9ea9965afc784\include\glm\./ext\../detail\type_vec3.inl:39:49: note: possibly throwing constructor declared here
+   39 |         GLM_FUNC_QUALIFIER GLM_CONSTEXPR vec<3, T, Q>::vec(T _x, T _y, T _z)
+      |                                                        ^
+examples\opengl\OpenGLMain.cpp:47:17: warning: initialization of 'kBoxColor' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   47 | const glm::vec3 kBoxColor{214.0f / 255.0f, 79.0f / 255.0f, 56.0f / 255.0f};
+      |                 ^
+C:\Users\eddyg\AppData\Local\.xmake\packages\g\glm\1.0.1\18615f0387cd4e2ab2e9ea9965afc784\include\glm\./ext\../detail\type_vec3.inl:39:49: note: possibly throwing constructor declared here
+   39 |         GLM_FUNC_QUALIFIER GLM_CONSTEXPR vec<3, T, Q>::vec(T _x, T _y, T _z)
+      |                                                        ^
+examples\opengl\OpenGLMain.cpp:48:17: warning: initialization of 'kOutlineColor' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   48 | const glm::vec3 kOutlineColor{1.0f, 236.0f / 255.0f, 214.0f / 255.0f};
+      |                 ^
+C:\Users\eddyg\AppData\Local\.xmake\packages\g\glm\1.0.1\18615f0387cd4e2ab2e9ea9965afc784\include\glm\./ext\../detail\type_vec3.inl:39:49: note: possibly throwing constructor declared here
+   39 |         GLM_FUNC_QUALIFIER GLM_CONSTEXPR vec<3, T, Q>::vec(T _x, T _y, T _z)
+      |                                                        ^
+examples\opengl\OpenGLMain.cpp:51:17: warning: initialization of 'kSpherePosition' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   51 | const glm::vec3 kSpherePosition{1.95f, 1.15f, 0.0f};
+      |                 ^
+C:\Users\eddyg\AppData\Local\.xmake\packages\g\glm\1.0.1\18615f0387cd4e2ab2e9ea9965afc784\include\glm\./ext\../detail\type_vec3.inl:39:49: note: possibly throwing constructor declared here
+   39 |         GLM_FUNC_QUALIFIER GLM_CONSTEXPR vec<3, T, Q>::vec(T _x, T _y, T _z)
+      |                                                        ^
+examples\opengl\OpenGLMain.cpp:52:17: warning: initialization of 'kSphereColor' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   52 | const glm::vec3 kSphereColor{0.16f, 0.71f, 0.95f};
+      |                 ^
+C:\Users\eddyg\AppData\Local\.xmake\packages\g\glm\1.0.1\18615f0387cd4e2ab2e9ea9965afc784\include\glm\./ext\../detail\type_vec3.inl:39:49: note: possibly throwing constructor declared here
+   39 |         GLM_FUNC_QUALIFIER GLM_CONSTEXPR vec<3, T, Q>::vec(T _x, T _y, T _z)
+      |                                                        ^
+examples\opengl\OpenGLMain.cpp:56:17: warning: initialization of 'kLightDirection' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   56 | const glm::vec3 kLightDirection = glm::normalize(glm::vec3{-0.4f, -1.0f, -0.3f});
+      |                 ^
+C:\Users\eddyg\AppData\Local\.xmake\packages\g\glm\1.0.1\18615f0387cd4e2ab2e9ea9965afc784\include\glm\./ext\../detail\type_vec3.inl:39:49: note: possibly throwing constructor declared here
+   39 |         GLM_FUNC_QUALIFIER GLM_CONSTEXPR vec<3, T, Q>::vec(T _x, T _y, T _z)
+      |                                                        ^
+examples\opengl\OpenGLMain.cpp:58:17: warning: initialization of 'kCameraTarget' with static storage duration may throw an exception that cannot be caught [bugprone-throwing-static-initialization,cert-err58-cpp]
+   58 | const glm::vec3 kCameraTarget{0.0f, 1.0f, 0.0f};
+      |                 ^
+C:\Users\eddyg\AppData\Local\.xmake\packages\g\glm\1.0.1\18615f0387cd4e2ab2e9ea9965afc784\include\glm\./ext\../detail\type_vec3.inl:39:49: note: possibly throwing constructor declared here
+   39 |         GLM_FUNC_QUALIFIER GLM_CONSTEXPR vec<3, T, Q>::vec(T _x, T _y, T _z)
+      |                                                        ^
+examples\opengl\OpenGLMain.cpp:211:23: error: no member named 'HDRBloom' in namespace 'shimera' [clang-diagnostic-error]
+  211 |         .add<shimera::HDRBloom>();
+      |                       ^~~~~~~~
+examples\opengl\OpenGLMain.cpp:319:27: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+  319 |                           reinterpret_cast<const void*>(offsetof(Vertex, position)));
+      |                           ^
+examples\opengl\OpenGLMain.cpp:322:27: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+  322 |                           reinterpret_cast<const void*>(offsetof(Vertex, normal)));
+      |                           ^
+examples\opengl\OpenGLMain.cpp:325:27: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+  325 |                           reinterpret_cast<const void*>(offsetof(Vertex, uv)));
+      |                           ^
+examples\opengl\OpenGLMain.cpp:363:6: warning: initializer list should have a trailing comma [readability-trailing-comma]
+  363 |     }};
+      |      ^
+      |      ,
+examples\opengl\OpenGLMain.cpp:386:31: warning: use of a signed integer operand with a binary bitwise operator [bugprone-signed-bitwise]
+  386 |         const glm::vec3 sign{(i & 1) ? 1.0f : -1.0f, (i & 2) ? 1.0f : -1.0f, (i & 4) ? 1.0f : -1.0f};
+      |                               ^ ~
+examples\opengl\OpenGLMain.cpp:386:55: warning: use of a signed integer operand with a binary bitwise operator [bugprone-signed-bitwise]
+  386 |         const glm::vec3 sign{(i & 1) ? 1.0f : -1.0f, (i & 2) ? 1.0f : -1.0f, (i & 4) ? 1.0f : -1.0f};
+      |                                                       ^ ~
+examples\opengl\OpenGLMain.cpp:386:79: warning: use of a signed integer operand with a binary bitwise operator [bugprone-signed-bitwise]
+  386 |         const glm::vec3 sign{(i & 1) ? 1.0f : -1.0f, (i & 2) ? 1.0f : -1.0f, (i & 4) ? 1.0f : -1.0f};
+      |                                                                               ^ ~
+examples\opengl\OpenGLMain.cpp:392:50: warning: use of a signed integer operand with a binary bitwise operator [bugprone-signed-bitwise]
+  392 |         for (GLuint axis = 1; axis < 8; axis <<= 1) {
+      |                                              ~~~ ^
+examples\opengl\OpenGLMain.cpp:403:30: warning: either cast from 'int' to 'size_t' (aka 'unsigned long long') is ineffective, or there is loss of precision before the conversion [bugprone-misplaced-widening-cast]
+  403 |     const auto vertexCount = static_cast<size_t>((slices + 1) * (stacks + 1));
+      |                              ^
+examples\opengl\OpenGLMain.cpp:420:30: warning: either cast from 'int' to 'size_t' (aka 'unsigned long long') is ineffective, or there is loss of precision before the conversion [bugprone-misplaced-widening-cast]
+  420 |     geometry.indices.reserve(static_cast<size_t>(slices * stacks * 6));
+      |                              ^
+examples\opengl\OpenGLMain.cpp:472:13: warning: use of a signed integer operand with a binary bitwise operator [bugprone-signed-bitwise]
+  472 |     glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
+      |             ^                   ~
+C:\Users\eddyg\AppData\Local\.xmake\packages\g\glew\2.2.0\b624c40e764e48a2989368361626750b\include\GL/glew.h:768:29: note: expanded from macro 'GL_COLOR_BUFFER_BIT'
+  768 | #define GL_COLOR_BUFFER_BIT 0x00004000
+      |                             ^~~~~~~~~~
+examples\opengl\OpenGLMain.cpp:525:5: warning: an exception may be thrown in function 'main' which should not throw exceptions [bugprone-exception-escape]
+  525 | int main() {
+      |     ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xmemory:108:5: note: frame #0: unhandled exception of type 'bad_array_new_length' may be thrown in function '_Throw_bad_array_new_length' here
+  108 |     _THROW(bad_array_new_length{});
+      |     ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\yvals.h:484:21: note: expanded from macro '_THROW'
+  484 | #define _THROW(...) throw(__VA_ARGS__)
+      |                     ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xmemory:118:13: note: frame #1: function '_Get_size_of_n<32ULL>' calls function '_Throw_bad_array_new_length' here
+  118 |             _Throw_bad_array_new_length(); // multiply overflow
+      |             ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xmemory:994:68: note: frame #2: function 'allocate' calls function '_Get_size_of_n<32ULL>' here
+  994 |         return static_cast<_Ty*>(_STD _Allocate<_New_alignof<_Ty>>(_Get_size_of_n<sizeof(_Ty)>(_Count)));
+      |                                                                    ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xmemory:2335:16: note: frame #3: function '_Allocate_at_least_helper<std::allocator<OpenGLMain::Vertex>>' calls function 'allocate' here
+ 2335 |         return _Al.allocate(_Count);
+      |                ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\vector:2042:33: note: frame #4: function '_Buy_raw' calls function '_Allocate_at_least_helper<std::allocator<OpenGLMain::Vertex>>' here
+ 2042 |         const pointer _Newvec = _STD _Allocate_at_least_helper(_Getal(), _Newcapacity);
+      |                                 ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\yvals_core.h:1933:17: note: expanded from macro '_STD'
+ 1933 | #define _STD    ::std::
+      |                 ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\vector:2063:9: note: frame #5: function '_Buy_nonzero' calls function '_Buy_raw' here
+ 2063 |         _Buy_raw(_Newcapacity);
+      |         ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\vector:2120:13: note: frame #6: function '_Construct_n<const OpenGLMain::Vertex *, const OpenGLMain::Vertex *>' calls function '_Buy_nonzero' here
+ 2120 |             _Buy_nonzero(_Count);
+      |             ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\vector:723:9: note: frame #7: function 'vector' calls function '_Construct_n<const OpenGLMain::Vertex *, const OpenGLMain::Vertex *>' here
+  723 |         _Construct_n(_Convert_size<size_type>(_Ilist.size()), _Ilist.begin(), _Ilist.end());
+      |         ^
+examples\opengl\OpenGLMain.cpp:339:31: note: frame #8: function 'createFloor' calls function 'vector' here
+  339 |     const std::vector<Vertex> vertices{
+      |                               ^
+examples\opengl\OpenGLMain.cpp:197:15: note: frame #9: function 'init' calls function 'createFloor' here
+  197 |     m_floor = createFloor();
+      |               ^
+examples\opengl\OpenGLMain.cpp:527:10: note: frame #10: function 'main' calls function 'init' here
+  527 |     if (!example.init("Shimera - OpenGL 3D example", kWindowWidth, kWindowHeight))
+      |          ^
+examples\raylib\RaylibMain.cpp:33:20: warning: use of a signed integer operand with a binary bitwise operator [bugprone-signed-bitwise]
+   33 |     SetConfigFlags(FLAG_WINDOW_RESIZABLE | FLAG_MSAA_4X_HINT);
+      |                    ^~~~~~~~~~~~~~~~~~~~~ ~
+examples\raylib\RaylibMain.cpp:49:18: warning: static member accessed through instance [readability-static-accessed-through-instance]
+   49 |     std::cout << m_context->getRendererInfo() << std::endl;
+      |                  ^
+examples\raylib\RaylibMain.cpp:49:18: note: member base expression may carry some side effects
+   49 |     std::cout << m_context->getRendererInfo() << std::endl;
+      |                  ^~~~~~~~~~~
+      |                  shimera::Context::
+examples\raylib\RaylibMain.cpp:49:50: warning: do not use 'std::endl' with streams; use '\n' instead [performance-avoid-endl]
+   49 |     std::cout << m_context->getRendererInfo() << std::endl;
+      |                                                  ^~~~~~~~~
+      |                                                  '\n'
+examples\raylib\RaylibMain.cpp:78:5: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+   78 |     m_scene->begin();
+      |     ^~~~~~~
+examples\raylib\RaylibMain.cpp:86:5: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+   86 |     m_scene->end();
+      |     ^~~~~~~
+examples\raylib\RaylibMain.cpp:89:9: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+   89 |         m_fx->get<shimera::Distortion>().withTime(GetTime());
+      |         ^~~~
+examples\raylib\RaylibMain.cpp:89:51: warning: narrowing conversion from 'double' to 'float' [bugprone-narrowing-conversions]
+   89 |         m_fx->get<shimera::Distortion>().withTime(GetTime());
+      |                                                   ^
+examples\raylib\RaylibMain.cpp:90:9: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+   90 |         m_fx->render(*m_scene);
+      |         ^~~~
+examples\raylib\RaylibMain.cpp:90:23: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+   90 |         m_fx->render(*m_scene);
+      |                       ^~~~~~~
+examples\sdl\SdlMain.cpp:127:9: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  127 |         m_fx->get<shimera::Distortion>().withTime(static_cast<float>(SDL_GetTicks()) / 300);
+      |         ^~~~
+examples\sdl\SdlMain.cpp:137:5: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  137 |     m_scene->resize(width, height);
+      |     ^~~~~~~
+examples\sdl\SdlMain.cpp:138:5: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  138 |     m_fx->resize(width, height);
+      |     ^~~~
+examples\sdl\SdlMain.cpp:142:5: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  142 |     m_scene->begin();
+      |     ^~~~~~~
+examples\sdl\SdlMain.cpp:151:5: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  151 |     m_scene->end();
+      |     ^~~~~~~
+examples\sdl\SdlMain.cpp:153:5: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  153 |     m_fx->render(*m_scene);
+      |     ^~~~
+examples\sdl\SdlMain.cpp:153:19: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  153 |     m_fx->render(*m_scene);
+      |                   ^~~~~~~
+examples\sdl\SdlMain.cpp:185:74: warning: initializer list should have a trailing comma [readability-trailing-comma]
+  185 |                                        centerY + std::sin(angle) * radius},
+      |                                                                          ^
+      |                                                                          ,
+examples\sdl\SdlMain.cpp:186:58: warning: initializer list should have a trailing comma [readability-trailing-comma]
+  186 |                                       color, {0.0f, 0.0f}});
+      |                                                          ^
+      |                                                          ,
+examples\sdl\SdlMain.cpp:202:13: warning: all parameters should be named in a function [readability-named-parameter]
+  202 | int main(int, char**) {
+      |             ^       
+      |              /*unused*/  /*unused*/
+examples\sfml\SfmlMain.cpp:110:33: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  110 |     sf::RenderTexture& scene = *m_target->native<sf::RenderTexture>();
+      |                                 ^~~~~~~~
+examples\sfml\SfmlMain.cpp:112:5: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  112 |     m_target->begin();
+      |     ^~~~~~~~
+examples\sfml\SfmlMain.cpp:117:5: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  117 |     m_target->end();
+      |     ^~~~~~~~
+examples\sfml\SfmlMain.cpp:119:5: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  119 |     m_pipeline->get<shimera::Distortion>().withTime(m_clock.getElapsedTime().asSeconds());
+      |     ^~~~~~~~~~
+examples\sfml\SfmlMain.cpp:122:5: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  122 |     m_pipeline->render(*m_target);
+      |     ^~~~~~~~~~
+examples\sfml\SfmlMain.cpp:122:25: warning: unchecked access to optional value [bugprone-unchecked-optional-access]
+  122 |     m_pipeline->render(*m_target);
+      |                         ^~~~~~~~
+examples\sfml\SfmlMain.cpp:133:5: warning: an exception may be thrown in function 'main' which should not throw exceptions [bugprone-exception-escape]
+  133 | int main() {
+      |     ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xmemory:108:5: note: frame #0: unhandled exception of type 'bad_array_new_length' may be thrown in function '_Throw_bad_array_new_length' here
+  108 |     _THROW(bad_array_new_length{});
+      |     ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\yvals.h:484:21: note: expanded from macro '_THROW'
+  484 | #define _THROW(...) throw(__VA_ARGS__)
+      |                     ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xmemory:118:13: note: frame #1: function '_Get_size_of_n<2ULL>' calls function '_Throw_bad_array_new_length' here
+  118 |             _Throw_bad_array_new_length(); // multiply overflow
+      |             ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xmemory:994:68: note: frame #2: function 'allocate' calls function '_Get_size_of_n<2ULL>' here
+  994 |         return static_cast<_Ty*>(_STD _Allocate<_New_alignof<_Ty>>(_Get_size_of_n<sizeof(_Ty)>(_Count)));
+      |                                                                    ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xmemory:2335:16: note: frame #3: function '_Allocate_at_least_helper<std::allocator<wchar_t>>' calls function 'allocate' here
+ 2335 |         return _Al.allocate(_Count);
+      |                ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xstring:879:26: note: frame #4: function '_Allocate_for_capacity<std::basic_string<wchar_t>::_Allocation_policy::_At_least>' calls function '_Allocate_at_least_helper<std::allocator<wchar_t>>' here
+  879 |             _Fancy_ptr = _Allocate_at_least_helper(_Al, _Capacity);
+      |                          ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xstring:3011:41: note: frame #5: function '_Reallocate_grow_by<(lambda at C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xstring:1593:13), unsigned long long, wchar_t>' calls function '_Allocate_for_capacity<std::basic_string<wchar_t>::_Allocation_policy::_At_least>' here
+ 3011 |         const pointer _New_ptr        = _Allocate_for_capacity(_Al, _New_capacity); // throws
+      |                                         ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xstring:1591:16: note: frame #6: function 'append' calls function '_Reallocate_grow_by<(lambda at C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xstring:1593:13), unsigned long long, wchar_t>' here
+ 1591 |         return _Reallocate_grow_by(
+      |                ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xstring:2321:13: note: frame #7: function 'resize' calls function 'append' here
+ 2321 |             append(static_cast<size_type>(_New_size - _Old_size), _Ch);
+      |             ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\filesystem:50:13: note: frame #8: function '_Convert_narrow_to_wide' calls function 'resize' here
+   50 |             _Output.resize(static_cast<size_t>(_Len));
+      |             ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\filesystem:197:20: note: frame #9: function '_Convert_stringoid_to_wide<std::filesystem::_Normal_conversion>' calls function '_Convert_narrow_to_wide' here
+  197 |             return _Convert_narrow_to_wide(__std_fs_code_page(), _Input);
+      |                    ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\filesystem:281:16: note: frame #10: function '_Convert_Source_to_wide<const char *, std::filesystem::_Normal_conversion>' calls function '_Convert_stringoid_to_wide<std::filesystem::_Normal_conversion>' here
+  281 |         return _Convert_stringoid_to_wide(_Stringoid_from_Source(_Source), _Tag);
+      |                ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\filesystem:648:65: note: frame #11: function 'path<const char *, 0>' calls function '_Convert_Source_to_wide<const char *, std::filesystem::_Normal_conversion>' here
+  648 |         path(const _Src& _Source, format = auto_format) : _Text(_Convert_Source_to_wide(_Source)) {
+      |                                                                 ^
+examples\sfml\SfmlMain.cpp:49:20: note: frame #12: function 'SfmlMain' calls function 'path<const char *, 0>' here
+   49 |       m_background(kBackgroundPath),
+      |                    ^
+examples\sfml\SfmlMain.cpp:135:18: note: frame #13: function 'main' calls function 'SfmlMain' here
+  135 |         SfmlMain example("Shimera - SFML 3 2D example", kWindowWidth, kWindowHeight);
+      |                  ^
+src\Context.hpp:36:9: warning: class 'Context' can be made trivially destructible by defaulting the destructor on its first declaration [performance-trivially-destructible]
+   36 |         ~Context();
+      |         ^         
+      |                    = default
+Shimera\src\Context.cpp:70:10: note: destructor definition is here
+   70 | Context::~Context() = default;
+      |          ^
+src\GL\GLFramebuffer.cpp:62:17: warning: use of a signed integer operand with a binary bitwise operator [bugprone-signed-bitwise]
+   62 |     GLC(glClear(GL_DEPTH_BUFFER_BIT | GL_STENCIL_BUFFER_BIT));
+      |                 ^
+C:\Users\eddyg\AppData\Local\.xmake\packages\g\glew\2.2.0\b624c40e764e48a2989368361626750b\include\GL/glew.h:355:29: note: expanded from macro 'GL_DEPTH_BUFFER_BIT'
+  355 | #define GL_DEPTH_BUFFER_BIT 0x00000100
+      |                             ^~~~~~~~~~
+src\GL/GLError.hpp:39:43: note: expanded from macro 'GLC'
+   39 | #define GLC(x) ::shimera::clearGLErrors();\
+      |                                           ^
+   40 | x;\
+      | ~
+src\GL\GLFramebuffer.cpp:89:17: warning: use of a signed integer operand with a binary bitwise operator [bugprone-signed-bitwise]
+   89 |     GLC(glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT | GL_STENCIL_BUFFER_BIT));
+      |                 ^
+C:\Users\eddyg\AppData\Local\.xmake\packages\g\glew\2.2.0\b624c40e764e48a2989368361626750b\include\GL/glew.h:768:29: note: expanded from macro 'GL_COLOR_BUFFER_BIT'
+  768 | #define GL_COLOR_BUFFER_BIT 0x00004000
+      |                             ^
+src\GL/GLError.hpp:39:43: note: expanded from macro 'GLC'
+   39 | #define GLC(x) ::shimera::clearGLErrors();\
+      |                                           ^
+   40 | x;\
+      | ~
+src\GL\GLPostProcessor.cpp:53:34: warning: initializer list should have a trailing comma [readability-trailing-comma]
+   53 |          1.0f,  1.0f,  1.0f, 1.0f
+      |                                  ^
+      |                                  ,
+src\GL\GLPostProcessor.cpp:57:16: warning: initializer list should have a trailing comma [readability-trailing-comma]
+   57 |         0, 2, 3
+      |                ^
+      |                ,
+src\GL\GLShader.cpp:40:1: warning: consider using 'std::string_view' to avoid unnecessary copying and allocations [modernize-use-string-view]
+   40 | std::string stageName(const uint32_t stage) {
+      | ^~~~~~~~~~~
+      | std::string_view
+src\GL\GLShader.cpp:60:12: warning: avoid repeating the return type from the declaration; use a braced initializer list instead [modernize-return-braced-init-list]
+   60 |     return std::string(buffer.data(), static_cast<size_t>(length));
+      |            ^~~~~~~~~~~~                                          ~
+      |            {                                                     }
+src\GL\GLShader.cpp:172:16: warning: function 'setUniform' has cognitive complexity of 29 (threshold 25) [readability-function-cognitive-complexity]
+  172 | void GLShader::setUniform(const std::string& name, const UniformValue& value) {
+      |                ^
+src\GL\GLShader.cpp:174:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  174 |     for (UniformBlock& block : m_blocks) {
+      |     ^
+src\GL\GLShader.cpp:175:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  175 |         if (block.write(name, value))
+      |         ^
+src\GL\GLShader.cpp:180:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+  180 |     if (location == -1) {
+      |     ^
+src\GL\GLShader.cpp:188:16: note: nesting level increased to 1
+  188 |     std::visit([location]<typename T0>(T0&& val) {
+      |                ^
+src\GL\GLShader.cpp:190:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+  190 |         if constexpr (std::is_same_v<T, float>) {
+      |         ^
+src\GL\GLShader.cpp:191:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  191 |             GLC(glUniform1f(location, val));
+      |             ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\GL\GLShader.cpp:192:16: note: +1, nesting level increased to 2
+  192 |         } else if constexpr (std::is_same_v<T, int>) {
+      |                ^
+src\GL\GLShader.cpp:193:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  193 |             GLC(glUniform1i(location, val));
+      |             ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\GL\GLShader.cpp:194:16: note: +1, nesting level increased to 2
+  194 |         } else if constexpr (std::is_same_v<T, Vec2<float>>) {
+      |                ^
+src\GL\GLShader.cpp:195:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  195 |             GLC(glUniform2f(location, val.x, val.y));
+      |             ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\GL\GLShader.cpp:196:16: note: +1, nesting level increased to 2
+  196 |         } else if constexpr (std::is_same_v<T, Vec3<float>>) {
+      |                ^
+src\GL\GLShader.cpp:197:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  197 |             GLC(glUniform3f(location, val.x, val.y, val.z));
+      |             ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\GL\GLShader.cpp:198:16: note: +1, nesting level increased to 2
+  198 |         } else if constexpr (std::is_same_v<T, Vec4<float>>) {
+      |                ^
+src\GL\GLShader.cpp:199:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  199 |             GLC(glUniform4f(location, val.x, val.y, val.z, val.w));
+      |             ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\GL\GLShader.cpp:200:16: note: +1, nesting level increased to 2
+  200 |         } else if constexpr (std::is_same_v<T, Mat4>) {
+      |                ^
+src\GL\GLShader.cpp:201:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+  201 |             GLC(glUniformMatrix4fv(location, 1, GL_FALSE, val.m));
+      |             ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\GL\GLTexture.cpp:29:59: warning: member initializer for 'm_owned' is redundant [modernize-use-default-member-init]
+   29 |     : m_handle(handle), m_width(width), m_height(height), m_owned(false) {}
+      |                                                           ^~~~~~~~~~~~~~
+src\effects\Pixelisation.cpp:24:88: warning: parameter 'gap' is unused [misc-unused-parameters]
+   24 | Pixelisation::Pixelisation(const float pixelSizeX, const float pixelSizeY, const float gap,
+      |                                                                                        ^~~
+      |                                                                                         /*gap*/
+src\hosts\RaylibTarget.cpp:67:48: warning: initializer list should have a trailing comma [readability-trailing-comma]
+   67 |                      m.m12, m.m13, m.m14, m.m15}};
+      |                                                ^
+      |                                                ,
+src\hosts\RaylibTarget.cpp:67:49: warning: initializer list should have a trailing comma [readability-trailing-comma]
+   67 |                      m.m12, m.m13, m.m14, m.m15}};
+      |                                                 ^
+      |                                                 ,
+src\hosts\SdlTarget.cpp:121:9: warning: multiple statement macro used without braces; some statements will be unconditionally executed [bugprone-multiple-statement-macro]
+  121 |         GLC(glGenFramebuffers(1, &m_sdlFbo));
+      |         ^
+src\materials\Material.cpp:33:16: warning: function 'applyRenderState' has cognitive complexity of 27 (threshold 25) [readability-function-cognitive-complexity]
+   33 | void Material::applyRenderState() const {
+      |                ^
+src\materials\Material.cpp:34:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+   34 |     if (m_depthTest) {
+      |     ^
+src\materials\Material.cpp:35:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   35 |         GLC(glEnable(GL_DEPTH_TEST));
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\materials\Material.cpp:36:7: note: +1, nesting level increased to 1
+   36 |     } else {
+      |       ^
+src\materials\Material.cpp:37:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   37 |         GLC(glDisable(GL_DEPTH_TEST));
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\materials\Material.cpp:40:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+   40 |     if (m_cullBackFaces) {
+      |     ^
+src\materials\Material.cpp:41:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   41 |         GLC(glEnable(GL_CULL_FACE));
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\materials\Material.cpp:42:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   42 |         GLC(glCullFace(GL_BACK));
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\materials\Material.cpp:43:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   43 |         GLC(glFrontFace(GL_CCW));
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\materials\Material.cpp:44:7: note: +1, nesting level increased to 1
+   44 |     } else {
+      |       ^
+src\materials\Material.cpp:45:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   45 |         GLC(glDisable(GL_CULL_FACE));
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\materials\Material.cpp:48:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+   48 |     if (m_blend == Blend::None) {
+      |     ^
+src\materials\Material.cpp:49:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   49 |         GLC(glDisable(GL_BLEND));
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\materials\Material.cpp:53:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+   53 |     GLC(glEnable(GL_BLEND));
+      |     ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\materials\Material.cpp:54:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+   54 |     switch (m_blend) {
+      |     ^
+src\materials\Material.cpp:56:13: note: +2, including nesting penalty of 1, nesting level increased to 2
+   56 |             GLC(glBlendFunc(GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA));
+      |             ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\materials\Material.cpp:59:13: note: +2, including nesting penalty of 1, nesting level increased to 2
+   59 |             GLC(glBlendFunc(GL_ONE, GL_ONE));
+      |             ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\materials\Material.cpp:63:13: note: +2, including nesting penalty of 1, nesting level increased to 2
+   63 |             GLC(glBlendFunc(GL_ONE, GL_ONE_MINUS_SRC_ALPHA));
+      |             ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\uniform\UniformBlock.cpp:34:41: warning: function 'discoverAll' has cognitive complexity of 33 (threshold 25) [readability-function-cognitive-complexity]
+   34 | std::vector<UniformBlock> UniformBlock::discoverAll(const uint32_t program) {
+      |                                         ^
+src\uniform\UniformBlock.cpp:36:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+   36 |     GLC(glGetProgramiv(program, GL_ACTIVE_UNIFORM_BLOCKS, &blockCount));
+      |     ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\uniform\UniformBlock.cpp:41:5: note: +1, including nesting penalty of 0, nesting level increased to 1
+   41 |     for (int index = 0; index < blockCount; ++index) {
+      |     ^
+src\uniform\UniformBlock.cpp:43:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   43 |         GLC(glGetActiveUniformBlockiv(program, index, GL_UNIFORM_BLOCK_DATA_SIZE, &dataSize));
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\uniform\UniformBlock.cpp:49:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   49 |         GLC(glGenBuffers(1, &block.m_buffer));
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\uniform\UniformBlock.cpp:50:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   50 |         GLC(glBindBuffer(GL_UNIFORM_BUFFER, block.m_buffer));
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\uniform\UniformBlock.cpp:51:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   51 |         GLC(glBufferData(GL_UNIFORM_BUFFER, dataSize, nullptr, GL_DYNAMIC_DRAW));
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\uniform\UniformBlock.cpp:54:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   54 |         GLC(glUniformBlockBinding(program, index, block.m_bindingPoint));
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\uniform\UniformBlock.cpp:57:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   57 |         GLC(glGetActiveUniformBlockiv(program, index,
+      |         ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\uniform\UniformBlock.cpp:60:9: note: +2, including nesting penalty of 1, nesting level increased to 2
+   60 |         if (memberCount > 0) {
+      |         ^
+src\uniform\UniformBlock.cpp:62:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+   62 |             GLC(glGetActiveUniformBlockiv(program, index,
+      |             ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\uniform\UniformBlock.cpp:67:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+   67 |             GLC(glGetActiveUniformsiv(program, memberCount, indices.data(),
+      |             ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\uniform\UniformBlock.cpp:70:13: note: +3, including nesting penalty of 2, nesting level increased to 3
+   70 |             for (int i = 0; i < memberCount; ++i) {
+      |             ^
+src\uniform\UniformBlock.cpp:73:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+   73 |                 GLC(glGetActiveUniformName(program, indices[i],
+      |                 ^
+src\GL/GLError.hpp:40:3: note: expanded from macro 'GLC'
+   40 | x;\
+      |   ^
+src\GL/GLError.hpp:37:27: note: expanded from macro '\
+SHIMERA_ASSERT'
+   37 | #define SHIMERA_ASSERT(x) if (!(x)) SHIMERA_DEBUG_BREAK();
+      |                           ^
+src\uniform\UniformBlock.cpp:79:17: note: +4, including nesting penalty of 3, nesting level increased to 4
+   79 |                 if (const auto dot = memberName.rfind('.'); dot != std::string::npos)
+      |                 ^
+src\uniform\UniformBlock.cpp:71:17: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+   71 |                 char nameBuffer[256] = {};
+      |                 ^~~~~~~~~~~~~~~~~~~~
+src\uniform\UniformBlock.cpp:94:15: warning: an exception may be thrown in function 'UniformBlock' which should not throw exceptions [bugprone-exception-escape]
+   94 | UniformBlock::UniformBlock(UniformBlock&& other) noexcept
+      |               ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xmemory:108:5: note: frame #0: unhandled exception of type 'bad_array_new_length' may be thrown in function '_Throw_bad_array_new_length' here
+  108 |     _THROW(bad_array_new_length{});
+      |     ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\yvals.h:484:21: note: expanded from macro '_THROW'
+  484 | #define _THROW(...) throw(__VA_ARGS__)
+      |                     ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xmemory:118:13: note: frame #1: function '_Get_size_of_n<8ULL>' calls function '_Throw_bad_array_new_length' here
+  118 |             _Throw_bad_array_new_length(); // multiply overflow
+      |             ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xmemory:994:68: note: frame #2: function 'allocate' calls function '_Get_size_of_n<8ULL>' here
+  994 |         return static_cast<_Ty*>(_STD _Allocate<_New_alignof<_Ty>>(_Get_size_of_n<sizeof(_Ty)>(_Count)));
+      |                                                                    ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xhash:227:34: note: frame #3: function '_Assign_grow' calls function 'allocate' here
+  227 |             const auto _Newvec = _Alvec.allocate(_Cells); // throws
+      |                                  ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\xhash:333:9: note: frame #4: function '_Hash' calls function '_Assign_grow' here
+  333 |         _Vec._Assign_grow(_Min_buckets * 2, _Unchecked_end());
+      |         ^
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.52.37025\include\unordered_map:245:45: note: frame #5: function 'unordered_map' calls function '_Hash' here
+  245 |     unordered_map(unordered_map&& _Right) : _Mybase(_STD move(_Right)) {}
+      |                                             ^
+src\uniform\UniformBlock.cpp:99:7: note: frame #6: function 'UniformBlock' calls function 'unordered_map' here
+   99 |       m_offsets(std::move(other.m_offsets)) {}
+      |       ^
+src\uniform\UniformBlock.cpp:122:22: warning: use 'contains' to check for membership [readability-container-contains]
+  122 |     return m_offsets.find(member) != m_offsets.end();
+      |                      ^~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                      contains member)
+src\uniform\UniformBlock.cpp:145:19: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+  145 |             const float packed[2] = {val.x, val.y};
+      |                   ^~~~~~~~~~~~~~~
+src\uniform\UniformBlock.cpp:148:19: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+  148 |             const float packed[3] = {val.x, val.y, val.z};
+      |                   ^~~~~~~~~~~~~~~
+src\uniform\UniformBlock.cpp:151:19: warning: do not declare C-style arrays, use 'std::array' instead [modernize-avoid-c-arrays]
+  151 |             const float packed[4] = {val.x, val.y, val.z, val.w};
+      |                   ^~~~~~~~~~~~~~~
+Suppressed 183230 warnings (183169 in non-user code, 27 NOLINT, 34 with check filters).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to 
+display errors from system headers as well.
+Found compiler error(s).
+
+==== Summary: 69 unique warnings
+48 in examples
+21 in src
+18 bugprone-unchecked-optional-access
+9 bugprone-throwing-static-initialization,cert-err58-cpp
+8 bugprone-signed-bitwise
+7 readability-trailing-comma
+4 modernize-avoid-c-arrays
+3 readability-function-cognitive-complexity
+3 bugprone-exception-escape
+3 performance-no-int-to-ptr
+2 bugprone-misplaced-widening-cast
+1 modernize-return-braced-init-list
+1 modernize-use-string-view
+1 clang-diagnostic-error
+1 readability-container-contains
+1 bugprone-multiple-statement-macro
+1 modernize-use-default-member-init
+1 bugprone-narrowing-conversions
+1 performance-avoid-endl
+1 readability-static-accessed-through-instance
+1 misc-unused-parameters
+1 performance-trivially-destructible
+1 readability-named-parameter

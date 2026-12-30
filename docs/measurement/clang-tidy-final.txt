@@ -1,0 +1,313 @@
+clang-tidy -p=build on src/, examples/ and tests/ (62 files) | Linux (WSL Ubuntu), branch chore/339-add-static-analysis-ci, commit 4b3fffd + Context fix (uncommitted) 2026-12-30 | LLVM version 23.1.8
+
+==== examples_opengl_OpenGLMain.cpp
+23844 warnings generated.
+Suppressed 23849 warnings (23844 in non-user code, 5 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== examples_raylib_RaylibMain.cpp
+9212 warnings generated.
+Suppressed 9215 warnings (9212 in non-user code, 3 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== examples_sdl_SdlMain.cpp
+7527 warnings generated.
+Suppressed 7529 warnings (7527 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== examples_sfml_SfmlMain.cpp
+9285 warnings generated.
+Suppressed 9300 warnings (9285 in non-user code, 15 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_Context.cpp
+16267 warnings generated.
+Suppressed 16267 warnings (16267 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_EffectPipeline.cpp
+17683 warnings generated.
+Suppressed 17685 warnings (17683 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_GL_GLError.cpp
+15561 warnings generated.
+Suppressed 15561 warnings (15561 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_GL_GLFramebuffer.cpp
+15404 warnings generated.
+Suppressed 15406 warnings (15404 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_GL_GLMesh.cpp
+15404 warnings generated.
+Suppressed 15404 warnings (15404 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_GL_GLPostProcessor.cpp
+17481 warnings generated.
+Suppressed 17482 warnings (17481 in non-user code, 1 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_GL_GLShader.cpp
+17885 warnings generated.
+Suppressed 17885 warnings (17885 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_GL_GLStateGuard.cpp
+13126 warnings generated.
+Suppressed 13126 warnings (13126 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_GL_GLTexture.cpp
+13328 warnings generated.
+Suppressed 13328 warnings (13328 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_common_File.cpp
+4552 warnings generated.
+Suppressed 4552 warnings (4552 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_AtmosphericScattering.cpp
+18506 warnings generated.
+Suppressed 18508 warnings (18506 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_Bloom.cpp
+6430 warnings generated.
+Suppressed 6432 warnings (6430 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_Brightness.cpp
+6430 warnings generated.
+Suppressed 6432 warnings (6430 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_ChromaticAberration.cpp
+6430 warnings generated.
+Suppressed 6432 warnings (6430 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_ColorTint.cpp
+6430 warnings generated.
+Suppressed 6432 warnings (6430 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_Contrast.cpp
+6430 warnings generated.
+Suppressed 6432 warnings (6430 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_Distortion.cpp
+6430 warnings generated.
+Suppressed 6432 warnings (6430 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_Effect.cpp
+6430 warnings generated.
+Suppressed 6432 warnings (6430 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_GaussianBlur.cpp
+6430 warnings generated.
+Suppressed 6432 warnings (6430 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_GodRays.cpp
+18304 warnings generated.
+Suppressed 18306 warnings (18304 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_Pixelisation.cpp
+6430 warnings generated.
+Suppressed 6432 warnings (6430 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_Saturation.cpp
+6430 warnings generated.
+Suppressed 6432 warnings (6430 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_Tonemap.cpp
+6430 warnings generated.
+Suppressed 6432 warnings (6430 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_effects_Vignette.cpp
+6430 warnings generated.
+Suppressed 6432 warnings (6430 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_hosts_GlfwTarget.cpp
+13742 warnings generated.
+Suppressed 13744 warnings (13742 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_hosts_RaylibTarget.cpp
+4242 warnings generated.
+Suppressed 4243 warnings (4242 in non-user code, 1 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_hosts_SdlTarget.cpp
+16932 warnings generated.
+Suppressed 16934 warnings (16932 in non-user code, 2 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_hosts_SfmlTarget.cpp
+8468 warnings generated.
+Suppressed 8483 warnings (8468 in non-user code, 15 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_materials_Fresnel.cpp
+6228 warnings generated.
+Suppressed 6228 warnings (6228 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_materials_Material.cpp
+17481 warnings generated.
+Suppressed 17481 warnings (17481 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_scene_Camera.cpp
+4920 warnings generated.
+Suppressed 4920 warnings (4920 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_scene_Transform.cpp
+4919 warnings generated.
+Suppressed 4919 warnings (4919 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_uniform_Mat4.cpp
+4937 warnings generated.
+Suppressed 4937 warnings (4937 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== src_uniform_UniformBlock.cpp
+16224 warnings generated.
+Suppressed 16224 warnings (16224 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_common_Main.cpp
+10126 warnings generated.
+Suppressed 10163 warnings (10126 in non-user code, 37 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_functional_effects_AtmosphericScatteringFunctionalTest.cpp
+22537 warnings generated.
+Suppressed 22591 warnings (22537 in non-user code, 54 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_functional_effects_EffectFunctionalTest.cpp
+22533 warnings generated.
+Suppressed 22586 warnings (22533 in non-user code, 53 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_functional_effects_GodRaysFunctionalTest.cpp
+22534 warnings generated.
+Suppressed 22588 warnings (22534 in non-user code, 54 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_functional_effects_TonemapFunctionalTest.cpp
+22532 warnings generated.
+Suppressed 22585 warnings (22532 in non-user code, 53 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_functional_materials_MaterialFunctionalTest.cpp
+22520 warnings generated.
+Suppressed 22573 warnings (22520 in non-user code, 53 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_integration_ContextTest.cpp
+10570 warnings generated.
+Suppressed 10609 warnings (10570 in non-user code, 39 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_integration_EffectPipelineTest.cpp
+21753 warnings generated.
+Suppressed 21792 warnings (21753 in non-user code, 39 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_integration_GL_GLFramebufferTest.cpp
+10570 warnings generated.
+Suppressed 10609 warnings (10570 in non-user code, 39 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_integration_GL_GLMeshTest.cpp
+21747 warnings generated.
+Suppressed 21786 warnings (21747 in non-user code, 39 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_integration_GL_GLShaderTest.cpp
+22356 warnings generated.
+Suppressed 22395 warnings (22356 in non-user code, 39 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_integration_GL_GLStateGuardTest.cpp
+21748 warnings generated.
+Suppressed 21787 warnings (21748 in non-user code, 39 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_integration_GL_GLTextureTest.cpp
+21747 warnings generated.
+Suppressed 21790 warnings (21747 in non-user code, 43 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_integration_hosts_HostTargetTest.cpp
+10570 warnings generated.
+Suppressed 10609 warnings (10570 in non-user code, 39 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_integration_uniform_UniformBlockTest.cpp
+21949 warnings generated.
+Suppressed 21988 warnings (21949 in non-user code, 39 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_unit_ErrorTest.cpp
+10126 warnings generated.
+Suppressed 10164 warnings (10126 in non-user code, 38 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_unit_common_ColorTest.cpp
+10132 warnings generated.
+Suppressed 10169 warnings (10132 in non-user code, 37 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_unit_common_FileTest.cpp
+10735 warnings generated.
+Suppressed 10772 warnings (10735 in non-user code, 37 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_unit_scene_CameraTest.cpp
+10533 warnings generated.
+Suppressed 10570 warnings (10533 in non-user code, 37 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_unit_scene_TransformTest.cpp
+10126 warnings generated.
+Suppressed 10163 warnings (10126 in non-user code, 37 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_unit_uniform_Mat4Test.cpp
+10126 warnings generated.
+Suppressed 10163 warnings (10126 in non-user code, 37 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_unit_uniform_Vec2Test.cpp
+10126 warnings generated.
+Suppressed 10163 warnings (10126 in non-user code, 37 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_unit_uniform_Vec3Test.cpp
+10126 warnings generated.
+Suppressed 10163 warnings (10126 in non-user code, 37 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== tests_unit_uniform_Vec4Test.cpp
+10126 warnings generated.
+Suppressed 10163 warnings (10126 in non-user code, 37 NOLINT).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+
+==== Summary: 0 unique warnings

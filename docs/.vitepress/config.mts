@@ -69,6 +69,7 @@ export default defineConfig({
               items: [
                 { text: 'Git Hooks', link: '/quality/git_hooks' },
                 { text: 'Security Map', link: '/quality/security_map'},
+                { text: 'Static Analysis Report', link: '/quality/static_analysis_report' },
                 { text: 'Branches', link: '/quality/branches' },
                 { text: 'Commits', link: '/quality/commits' }
               ]
@@ -148,6 +149,7 @@ export default defineConfig({
               items: [
                 { text: 'Git Hooks', link: '/fr/quality/git_hooks' },
                 { text: 'Security Map', link: '/fr/quality/security_map'},
+                { text: "Rapport d'analyse statique", link: '/fr/quality/static_analysis_report' },
                 { text: 'Branches', link: '/fr/quality/branches' },
                 { text: 'Commits', link: '/fr/quality/commits' }
               ]
